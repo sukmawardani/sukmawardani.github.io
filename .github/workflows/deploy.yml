@@ -25,7 +25,8 @@ jobs:
         with:
           node-version: 20
       - name: Install paket
-        run: npm install
+        run: npm install --legacy-peer-deps
+             
       - name: Build proyek
         run: npm run build
       - name: Siapkan Pages
