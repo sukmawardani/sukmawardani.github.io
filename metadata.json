@@ -1,0 +1,6 @@
+{
+  "name": "Sukma Wardani — Incoming Call",
+  "description": "Mobile-first iPhone Incoming Call microsite with quick links to Instagram, My Room, and slide-to-call WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
