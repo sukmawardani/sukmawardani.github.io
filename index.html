@@ -790,14 +790,18 @@
         >
           <!-- Layer 1: Full-Bleed Static Photo rendered immediately in first frame -->
           <div class="bg-layer" id="bgLayer" aria-hidden="true">
-            <img
-              id="bgPhoto"
-              class="bg-media"
-              src="/photo.png"
-              alt="Sukma Wardani"
-              fetchpriority="high"
-              decoding="sync"
-            />
+                    <video
+          id="bgPhoto"
+          class="bg-media"
+          src="/bg.mp4"
+          autoplay
+          loop
+          muted
+          playsinline
+          preload="auto"
+          aria-label="Sukma Wardani"
+        ></video>
+
 
             <!-- Dark top & bottom gradient scrims for crisp contrast -->
             <div class="bg-scrim-top"></div>
