@@ -1069,9 +1069,9 @@
         if (safeIg) messageBtn.href = safeIg;
         if (safeRoom) roomBtn.href = safeRoom;
         if (safeWa) whatsappFallbackLink.href = safeWa;
-        if (bgPhoto && safePhoto && bgPhoto.getAttribute("src") !== safePhoto) {
-          bgPhoto.src = safePhoto;
-        }
+       // if (bgPhoto && safePhoto && bgPhoto.getAttribute("src") !== safePhoto) {
+       //   bgPhoto.src = safePhoto;
+       // }
 
         // 2. Render live local clock in status bar (HH:MM)
         function updateClock() {
